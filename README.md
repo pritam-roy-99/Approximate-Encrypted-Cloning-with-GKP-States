@@ -31,6 +31,5 @@ Alternatively, run the notebooks in numerical order (01–09).
 - [plot_main.py](code/plot_main.py): Figure plotting.
 - [Figure1_bare_qubit_vs_gkp.tex](code/Figure1_bare_qubit_vs_gkp.tex): Encoding schematic.
 - [Figure8_heralded_architecture.tex](code/Figure8_heralded_architecture.tex): Heralded architecture schematic.
-- [validation/](validation/): Numerical consistency and cutoff checks.
 
 The numerical datasets are in [data/](data/) and [additional_direct_loss/](additional_direct_loss/). All PDF figures are in [figures/](figures/). Figure 6 is a supplied schematic.
