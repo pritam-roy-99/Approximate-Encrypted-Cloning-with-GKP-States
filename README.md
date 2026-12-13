@@ -1,51 +1,36 @@
-# Approximate encrypted cloning with finite-energy GKP states
+# Approximate Encrypted Cloning with GKP States
 
-Reproducibility package for the eight-figure manuscript **Quantifying recovery and information leakage in approximate encrypted quantum cloning**.
+Numerical codes and figures for *Quantifying recovery and information leakage in approximate encrypted quantum cloning*.
 
-## Manuscript figure mapping
-
-| Manuscript item | Notebook or source | PDF |
-|---|---|---|
-| Figure 1: encoding motivation | `code/Figure1_bare_qubit_vs_gkp.tex` | `figures/Figure1_bare_qubit_vs_gkp.pdf` |
-| Figure 2(a–c), combined lossless results | Notebooks 01–04 | `figures/Figure2_GKP_performance.pdf` |
-| Figure 3: direct recovery vs distance | Notebooks 05 and 08 | `figures/Figure3_GKP_recovery_distance.pdf` |
-| Figure 4: direct matched concealment vs distance | Notebooks 06 and 08 | `figures/Figure4_GKP_concealment_distance.pdf` |
-| Figure 5: direct coherent information vs distance | Notebook 07 | `figures/Figure5_GKP_coherent_information_distance.pdf` |
-| Figure 6: Gaussian optical architecture | Supplied schematic | `figures/Figure6_Gaussian_architecture.pdf` |
-| Figure 7: Gaussian loss and dual-rail comparison | Notebook 09 | `figures/Figure7_Gaussian_loss_comparison.pdf` |
-| Table I: Gaussian lossless results | Notebook 09 | `data/Table1_Gaussian_lossless.csv` |
-| Figure 8: heralded architecture | `code/Figure8_heralded_architecture.tex` | `figures/Figure8_heralded_architecture.pdf` |
-
-All eight manuscript PDFs match the Overleaf package. Individual panels of Figure 2 are also included. Figures 1, 6 and 8 are schematic illustrations, not simulation outputs. Figure 8 uses a vector extract of the manuscript schematic; its original TikZ is supplied.
-
-## Reproduction
-
-Tested on Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and threadpoolctl 3.6.0. From the project directory:
+## Run the codes
 
 ```bash
 python -m pip install -r requirements.txt
-python run_notebooks.py main         # All numerical manuscript plots
-python run_notebooks.py gaussian-and-lossless     # Figure 2, Figure 7 and Table I
-python run_notebooks.py direct-loss  # Figures 3–5 (slower)
-python run_notebooks.py plots        # Figures 2–4 using existing data
-python validation/check_direct.py
-python validation/check_additional.py
-python validation/check_direct_loss_cutoff.py
-python validation/check_gaussian.py
+python run_notebooks.py main
 ```
 
-Alternatively, execute notebooks 01–09 in order using Jupyter. Notebook 08 reads the arrays from 05 and 06, while 07 computes the full coherent-information plot. Data are included and no remote fetching is required.
+Alternatively, run the notebooks in numerical order (01–09).
 
-## Numerical models
+## Notebooks
 
-- Figure 2: manuscript grid Δ = 0.10, 0.12, …, 0.30, with all 21 calculated points retained in the data.
-- Figures 3–5: fixed direct decoder, Δ = 0.10 and 0.20, m = 2, 3, 4, distances 0–0.5 km in 0.05 km steps, signal-only, key-only and joint attenuation. Oscillator dimensions 1152 and 384, respectively. Raw checkpoints and CSVs are in `additional_direct_loss/`.
-- Figure 7: distinct measurement-based decoder, Δ = 0.20, evaluated distances 0, 0.1, 0.5, 1, 2 and 5 km, with pure loss and quantum-limited amplification, conditional on embedded ideal resources and private records. The dual-rail baseline is analytic.
+| Notebook | Purpose |
+|---|---|
+| [01](notebooks/01_Figure2a_recovery_fidelity.ipynb) | Fig. 2(a): recovery fidelity |
+| [02](notebooks/02_Figure2b_concealment_error.ipynb) | Fig. 2(b): concealment error |
+| [03](notebooks/03_Figure2c_coherent_information.ipynb) | Fig. 2(c): coherent information |
+| [04](notebooks/04_Figure2_combined.ipynb) | Fig. 2: combined plot |
+| [05](notebooks/05_Figure3_recovery_distance.ipynb) | Fig. 3: recovery fidelity versus distance |
+| [06](notebooks/06_Figure4_concealment_distance.ipynb) | Fig. 4: concealment error versus distance |
+| [07](notebooks/07_Figure5_coherent_information_distance.ipynb) | Fig. 5: coherent information versus distance |
+| [08](notebooks/08_Figure3_and_Figure4_combined.ipynb) | Figs. 3–4: combined distance plots |
+| [09](notebooks/09_Figure7_Gaussian_loss_and_Table1.ipynb) | Fig. 7 and Table I: Gaussian implementation |
 
-## Numerical qualifications
+## Other codes
 
-Recovery is reference-preserving and includes code-space leakage. The compressed Choi operator is not renormalized. Concealment is benchmark-relative (loss-matched in Figure 4), not optimized intrinsic concealment; markers or curves show midpoints of finite-model witness intervals. Coherent information includes all physical output sectors; negative values at the maximally mixed logical input are not zero-capacity certificates.
+- [Figure7_Gaussian_loss_and_Table1.py](code/Figure7_Gaussian_loss_and_Table1.py): Gaussian decoder and loss calculations.
+- [plot_main.py](code/plot_main.py): Figure plotting.
+- [Figure1_bare_qubit_vs_gkp.tex](code/Figure1_bare_qubit_vs_gkp.tex): Encoding schematic.
+- [Figure8_heralded_architecture.tex](code/Figure8_heralded_architecture.tex): Heralded architecture schematic.
+- [validation/](validation/): Numerical consistency and cutoff checks.
 
-Lossless direct entropy uses a displacement Gram representation. Loss calculations use a finite oscillator representation. Cutoff sensitivity and finite-model witness checks do not certify infinite-dimensional convergence. The audit verified all 198 direct-loss recovery points against the full-output computation and all 66 distinct concealment intervals. At 100 m, m = 2, increasing oscillator dimension from 1152 to 1408 (Δ = 0.10) or 384 to 512 (Δ = 0.20) changes recovery fidelity across the three loss scenarios by at most 8.2e-11 and 9.4e-13, respectively. The finite-Fock Appendix D operating point is not a numerical-figure result and was not independently regenerated by the supplied notebooks.
-
-`AUDIT.md` records the historical audit against the earlier five-figure revision. The revised manuscript restores the three direct loss figures based on these reproduced data. No license or publication status has been inferred.
+The numerical datasets are in [data/](data/) and [additional_direct_loss/](additional_direct_loss/). All PDF figures are in [figures/](figures/). Figure 6 is a supplied schematic.
