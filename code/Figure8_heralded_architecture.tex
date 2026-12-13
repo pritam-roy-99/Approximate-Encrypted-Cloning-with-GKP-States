@@ -1,0 +1,45 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{tikzpicture}[x=0.96cm,y=0.72cm,>=stealth,
+ every node/.style={font=\small},
+ gate/.style={draw=black!80,rounded corners=2pt,fill=blue!7,align=center},
+ measure/.style={draw=black!75,rounded corners=2pt,fill=orange!11,align=center},
+ wire/.style={line width=.65pt,black!80}]
+ % (a) Five-mode routing (select S1).
+ \node[anchor=west,font=\bfseries\small] at (0,3.75) {(a) Optical routing, $i=1$};
+ \foreach \y/\lab in {3/A,2.25/S_2,1.5/S_1,.75/N_1,0/N_2}{
+   \node[anchor=east] at (.72,\y) {$\lab$};
+   \draw[wire,->] (.82,\y)--(2,\y);
+ }
+ \node[gate,minimum width=1.7cm,minimum height=1.55cm] (enc) at (2.85,2.25) {$U_{a,d}$\\[-1pt]\scriptsize heralded};
+ \draw[wire,->] (3.74,3)--(4.9,3) node[anchor=west,font=\scriptsize] {discard};
+ \draw[wire,->] (3.74,2.25)--(7.55,2.25) node[anchor=west,font=\scriptsize] {other signal};
+ \draw[wire,->] (3.74,1.5)--(5.25,1.5);
+ \foreach \y in {.75,0}{\draw[wire,->] (2,\y)--(5.25,\y);}
+ \node[gate,minimum width=1.75cm,minimum height=1.55cm] (dec) at (6.17,.75) {$V_{1,a,d}$\\[-1pt]\scriptsize heralded};
+ \draw[wire,->] (7.09,1.5)--(7.55,1.5) node[anchor=west,font=\scriptsize] {recovered};
+ \foreach \y in {.75,0}{\draw[wire,->] (7.09,\y)--(7.55,\y) node[anchor=west,font=\scriptsize] {discard};}
+ \node[font=\scriptsize,fill=white,inner sep=1pt] at (3.55,.45) {key bypass};
+ \draw[densely dashed,black!45] (4.55,-.35)--(4.55,3.4);
+ \node[font=\scriptsize] at (2.5,-.48) {encoding};
+ \node[font=\scriptsize] at (6.3,-.48) {authorized recovery};
+ % (b) Generic gate teleportation block.
+ \begin{scope}[xshift=9.4cm]
+ \node[anchor=west,font=\bfseries\small] at (0,3.75)
+ {(b) Heralded gate module};
+ \node[gate,minimum width=4.05cm,minimum height=.82cm] (res) at (2.7,.25)
+ {$|\mathcal G_d\rangle_{HT}$\\[-1pt]\scriptsize preprepared source};
+ \foreach \j/\x in {1/1.35,2/2.7,3/4.05}{
+   \node[measure,minimum width=1.1cm,minimum height=.80cm] (b\j)
+     at (\x,2.15) {$\beta_\j$\\[-1pt]\scriptsize PNR};
+   \node[font=\scriptsize] at (\x,3.28) {input $\j$};
+   \draw[wire,->] (\x,3.04)--(b\j.north);
+   \draw[wire,->] (\x,.82)--(b\j.south)
+     node[midway,right,font=\scriptsize] {$H_\j$};
+   \draw[wire,->] (\x,-.32)--(\x,-.87)
+     node[below,font=\scriptsize] {$T_\j$};
+ }
+ \end{scope}
+\end{tikzpicture}
+\end{document}

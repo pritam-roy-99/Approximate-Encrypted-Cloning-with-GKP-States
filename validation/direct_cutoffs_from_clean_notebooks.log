@@ -1,0 +1,11 @@
+Maximum fidelity discrepancy (independent routines): 2.7375546274299722e-11
+All 63 lossless coherent-information bounds satisfied.
+0.1 2 recovery coarse minus nominal -4.924329832789454e-10 Gram tolerance 1e-14 minus nominal witness midpoint 4.635146433340509e-13
+0.1 3 recovery coarse minus nominal -2.615057059784931e-10 Gram tolerance 1e-14 minus nominal witness midpoint 3.4455034311764443e-13
+0.1 4 recovery coarse minus nominal -1.3870959936213012e-10 Gram tolerance 1e-14 minus nominal witness midpoint 2.749339384627847e-13
+0.2 2 recovery coarse minus nominal -1.57862611871451e-12 Gram tolerance 1e-14 minus nominal witness midpoint 1.2758370748766623e-13
+0.2 3 recovery coarse minus nominal -8.304468224196171e-14 Gram tolerance 1e-14 minus nominal witness midpoint 9.883760476725456e-14
+0.2 4 recovery coarse minus nominal 8.881784197001252e-15 Gram tolerance 1e-14 minus nominal witness midpoint 8.231609838205145e-14
+0.3 2 recovery coarse minus nominal 2.220446049250313e-16 Gram tolerance 1e-14 minus nominal witness midpoint 2.120525977034049e-14
+0.3 3 recovery coarse minus nominal 1.1102230246251565e-16 Gram tolerance 1e-14 minus nominal witness midpoint 1.782601843913767e-14
+0.3 4 recovery coarse minus nominal 1.1102230246251565e-16 Gram tolerance 1e-14 minus nominal witness midpoint 1.582067810090848e-14

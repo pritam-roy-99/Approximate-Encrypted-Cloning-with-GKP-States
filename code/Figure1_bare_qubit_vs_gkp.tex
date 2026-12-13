@@ -1,0 +1,44 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{navy}{HTML}{254B73}
+\definecolor{teal}{HTML}{087D83}
+\definecolor{rust}{HTML}{A34C35}
+\begin{document}
+\begin{tikzpicture}[font=\small,>=Latex, line cap=round, line join=round]
+\draw[gray!45] (0,0)--(17,0);
+\node[anchor=west,font=\bfseries] at (0,5.8) {(a) Single-photon dual-rail qubit};
+\node[anchor=west,font=\bfseries] at (0,2.65) {(b) Finite-energy GKP qubit};
+\node[font=\footnotesize\bfseries,text=gray!80!black] at (3,6.35) {Encoded input};
+\node[font=\footnotesize\bfseries,text=gray!80!black] at (8,6.35) {Optical attenuation};
+\node[font=\footnotesize\bfseries,text=gray!80!black] at (13.4,6.35) {Physical output};
+\draw[gray!35] (0,3.05)--(17,3.05);
+% dual rail
+\foreach \y in {4.6,4.1}{\draw[navy,thick] (1.1,\y)--(4.8,\y);}
+\fill[navy] (2.4,4.6) circle (0.12);\draw[navy,thick] (2.4,4.1) circle (0.12);
+\node[anchor=east,font=\scriptsize] at (1.05,4.6) {rail 1};\node[anchor=east,font=\scriptsize] at (1.05,4.1) {rail 2};
+\node at (3,3.55) {$|\psi\rangle=\alpha|10\rangle+\beta|01\rangle$};
+\draw[->,thick,navy] (5,4.35)--(6.5,4.35);
+\draw[rounded corners=3pt,fill=gray!8,draw=gray!65] (6.5,3.85) rectangle (9.4,4.85);
+\node at (7.95,4.35) {$\mathcal L_\eta^{\otimes 2}$};
+\draw[->,thick,navy] (9.4,4.35)--(10.2,4.35) |- (11,5.0);
+\draw[->,thick,rust] (10.2,4.35) |- (11,3.8);
+\node[anchor=west,text=navy] at (11.15,5.0) {$|\psi\rangle$ \quad (prob. $\eta$)};
+\node[anchor=west,text=rust] at (11.15,3.8) {$|00\rangle$ \quad (prob. $1-\eta$)};
+\node[anchor=west,font=\footnotesize,text=rust] at (11.15,3.4) {Photon lost: logical erasure};
+% gkp schematic probability density
+\begin{scope}[shift={(1.1,0.9)}]
+\draw[->,gray] (0,0)--(3.9,0) node[right,font=\scriptsize] {$q$};
+\draw[teal,thick,samples=180,domain=0:3.7,smooth,variable=\x] plot ({\x},{0.95*exp(-0.38*(\x-1.85)^2)*(exp(-65*(\x-0.35)^2)+exp(-65*(\x-1.1)^2)+exp(-65*(\x-1.85)^2)+exp(-65*(\x-2.6)^2)+exp(-65*(\x-3.35)^2))});
+\end{scope}
+\node at (3,0.42) {$W_\Delta|\psi\rangle=\sum_n c_n|n\rangle$};
+\draw[->,thick,teal] (5,1.5)--(6.5,1.5);
+\draw[rounded corners=3pt,fill=gray!8,draw=gray!65] (6.5,1) rectangle (9.4,2);
+\node at (7.95,1.5) {$\mathcal L_\eta$};
+\draw[->,thick,teal] (9.4,1.5)--(10.8,1.5);
+\node[anchor=west] at (11,2.05) {$\rho_\eta=\sum_{\ell\geq0}E_\ell\rho E_\ell^\dagger$};
+\node[anchor=west,font=\footnotesize,text=teal] at (11,1.45) {Photon loss need not erase the qubit};
+\node[anchor=west,font=\footnotesize] at (11,0.95) {Recoverability depends on $\eta$, $\Delta$ and decoding.};
+\node[anchor=west,font=\scriptsize,text=gray!80!black] at (0,-0.32) {Grid profile is schematic; both channels have the same per-mode transmissivity $\eta$.};
+\end{tikzpicture}
+\end{document}

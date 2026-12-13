@@ -1,0 +1,105 @@
+
+Delta = 0.100, Physical dimension = 232
+m = 2 | Concealment = 0.00092541 | Upper bound = 0.00092541 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.00125025 | Upper bound = 0.00125025 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.00156648 | Upper bound = 0.00156648 | Tr(J) = 1.0000000000
+
+Delta = 0.110, Physical dimension = 250
+m = 2 | Concealment = 0.00133942 | Upper bound = 0.00133942 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.00180378 | Upper bound = 0.00180378 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.00225277 | Upper bound = 0.00225277 | Tr(J) = 1.0000000000
+
+Delta = 0.120, Physical dimension = 278
+m = 2 | Concealment = 0.00187322 | Upper bound = 0.00187322 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.00251379 | Upper bound = 0.00251379 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.00312859 | Upper bound = 0.00312859 | Tr(J) = 1.0000000000
+
+Delta = 0.130, Physical dimension = 302
+m = 2 | Concealment = 0.00254485 | Upper bound = 0.00254485 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.00340212 | Upper bound = 0.00340212 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.00421828 | Upper bound = 0.00421828 | Tr(J) = 1.0000000000
+
+Delta = 0.140, Physical dimension = 328
+m = 2 | Concealment = 0.00337232 | Upper bound = 0.00337232 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.00448995 | Upper bound = 0.00448995 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.00554473 | Upper bound = 0.00554473 | Tr(J) = 1.0000000000
+
+Delta = 0.150, Physical dimension = 356
+m = 2 | Concealment = 0.00437335 | Upper bound = 0.00437335 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.00579741 | Upper bound = 0.00579741 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.00712882 | Upper bound = 0.00712882 | Tr(J) = 1.0000000000
+
+Delta = 0.160, Physical dimension = 386
+m = 2 | Concealment = 0.00556504 | Upper bound = 0.00556504 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.00734312 | Upper bound = 0.00734312 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.00898892 | Upper bound = 0.00898892 | Tr(J) = 1.0000000000
+
+Delta = 0.170, Physical dimension = 414
+m = 2 | Concealment = 0.00696355 | Upper bound = 0.00696355 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.00914382 | Upper bound = 0.00914382 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.01114044 | Upper bound = 0.01114044 | Tr(J) = 1.0000000000
+
+Delta = 0.180, Physical dimension = 438
+m = 2 | Concealment = 0.00858388 | Upper bound = 0.00858388 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.01121402 | Upper bound = 0.01121402 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.01359554 | Upper bound = 0.01359554 | Tr(J) = 1.0000000000
+
+Delta = 0.190, Physical dimension = 462
+m = 2 | Concealment = 0.01043957 | Upper bound = 0.01043957 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.01356578 | Upper bound = 0.01356578 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.01636291 | Upper bound = 0.01636291 | Tr(J) = 1.0000000000
+
+Delta = 0.200, Physical dimension = 484
+m = 2 | Concealment = 0.01254253 | Upper bound = 0.01254253 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.01620845 | Upper bound = 0.01620845 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.01944757 | Upper bound = 0.01944757 | Tr(J) = 1.0000000000
+
+Delta = 0.210, Physical dimension = 500
+m = 2 | Concealment = 0.01490282 | Upper bound = 0.01490282 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.01914854 | Upper bound = 0.01914854 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.02285091 | Upper bound = 0.02285091 | Tr(J) = 1.0000000000
+
+Delta = 0.220, Physical dimension = 512
+m = 2 | Concealment = 0.01752853 | Upper bound = 0.01752854 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.02238965 | Upper bound = 0.02238966 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.02657072 | Upper bound = 0.02657072 | Tr(J) = 1.0000000000
+
+Delta = 0.230, Physical dimension = 521
+m = 2 | Concealment = 0.02042567 | Upper bound = 0.02042570 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.02593245 | Upper bound = 0.02593248 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.03060130 | Upper bound = 0.03060133 | Tr(J) = 1.0000000000
+
+Delta = 0.240, Physical dimension = 527
+m = 2 | Concealment = 0.02359808 | Upper bound = 0.02359820 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.02977473 | Upper bound = 0.02977484 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.03493373 | Upper bound = 0.03493382 | Tr(J) = 1.0000000000
+
+Delta = 0.250, Physical dimension = 530
+m = 2 | Concealment = 0.02704745 | Upper bound = 0.02704781 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.03391149 | Upper bound = 0.03391180 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.03955612 | Upper bound = 0.03955637 | Tr(J) = 1.0000000000
+
+Delta = 0.260, Physical dimension = 531
+m = 2 | Concealment = 0.03077325 | Upper bound = 0.03077423 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.03833510 | Upper bound = 0.03833590 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.04445390 | Upper bound = 0.04445455 | Tr(J) = 1.0000000000
+
+Delta = 0.270, Physical dimension = 529
+m = 2 | Concealment = 0.03477282 | Upper bound = 0.03477514 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.04303547 | Upper bound = 0.04303733 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.04961026 | Upper bound = 0.04961174 | Tr(J) = 1.0000000000
+
+Delta = 0.280, Physical dimension = 525
+m = 2 | Concealment = 0.03904139 | Upper bound = 0.03904641 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.04800026 | Upper bound = 0.04800420 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.05500643 | Upper bound = 0.05500952 | Tr(J) = 1.0000000000
+
+Delta = 0.290, Physical dimension = 516
+m = 2 | Concealment = 0.04357210 | Upper bound = 0.04358210 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.05321511 | Upper bound = 0.05322283 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.06062214 | Upper bound = 0.06062807 | Tr(J) = 1.0000000000
+
+Delta = 0.300, Physical dimension = 512
+m = 2 | Concealment = 0.04835612 | Upper bound = 0.04837467 | Tr(J) = 1.0000000000
+m = 3 | Concealment = 0.05866385 | Upper bound = 0.05867791 | Tr(J) = 1.0000000000
+m = 4 | Concealment = 0.06643591 | Upper bound = 0.06644650 | Tr(J) = 1.0000000000
